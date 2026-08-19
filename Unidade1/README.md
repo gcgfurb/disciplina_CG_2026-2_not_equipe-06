@@ -1,4 +1,6 @@
 # Atividades 1
 
-[Assunto](Assunto.pdf)  
+Sistemas Multimídia  
+Alguns formatos de arquivos gráficos  
+
 [Slides.pdf](Slides.pdf)  

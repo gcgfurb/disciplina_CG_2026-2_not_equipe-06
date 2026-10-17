@@ -1,0 +1,25 @@
+{
+    "folders": [
+        {
+            "path": "."
+        },
+        {
+            "path": "../CG_N2_2"
+        },
+        {
+            "path": "../CG_N2_3"
+        },
+        {
+            "path": "../CG_N2_4"
+        },
+        {
+            "path": "../CG_N2_5"
+        },
+        {
+            "path": "../CG_N2_Exemplo"
+        },
+        {
+            "path": "../../CG_Biblioteca"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"name": "CG_Biblioteca",
+			"path": "../../CG_Biblioteca"
+		},
+		{
+			"name": "CG_N2_1",
+			"path": "."
+		},
+		{
+			"name": "CG_N2_2",
+			"path": "../CG_N2_2"
+		},
+		{
+			"name": "CG_N2_3",
+			"path": "../CG_N2_3"
+		},
+		{
+			"name": "CG_N2_4",
+			"path": "../CG_N2_4"
+		},
+		{
+			"name": "CG_N2_5",
+			"path": "../CG_N2_5"
+		}
+	],
+	"settings": {
+		"dotnet.defaultSolution": "CG_N2_Exemplo/CG_N2_Exemplo.sln"
+	}
+}

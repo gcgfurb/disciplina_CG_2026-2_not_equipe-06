@@ -1,0 +1,14 @@
+@startuml
+class Poligono {
+    + Poligono(_paiRef:Objeto, _rotulo:char, pontosPoligono:List<Ponto4D>)
+    - Atualizar() : void
+    + Aberto : bool <<get>> <<set>>
+    + AlternarAberto() : void
+    + AtribuirUltimoPonto(pto:Ponto4D) : void
+    + RemoverUltimoPonto() : void
+    - CentroBBoxNoEspacoDoPai() : Ponto4D
+    + EscalarNoCentroBBox(fator:double) : void
+    + RotacionarNoCentroBBox(graus:double) : void
+}
+Objeto <|-- Poligono
+@enduml
